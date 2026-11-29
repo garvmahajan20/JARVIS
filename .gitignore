@@ -9,6 +9,11 @@ __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
 # Virtual environments
 .venv/
@@ -19,6 +24,13 @@ ENV/
 # Frontend dependencies and build output
 frontend/node_modules/
 frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local demo recording outputs (keep recording scripts and demo fixtures)
+/JARVIS_FINAL_DEMO.webm
+/JARVIS_FINAL_COMPLETE_DEMO.webm
+/JARVIS_FINAL_LIVE_DEMO.webm
+/JARVIS_FINAL_LIVE_PIPELINE_DEMO.webm
 
 # Test, scratch & diagnostic artifacts
 .playwright-mcp/
