@@ -67,7 +67,7 @@ These are demonstration cases, not live procurement records.
 ## Repository Structure
 
 ```text
-hackathon/
+JARVIS/
 ├── backend/
 │   ├── api/
 │   ├── core/
@@ -100,8 +100,8 @@ hackathon/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/garvmahajan20/hackathon.git
-cd hackathon
+git clone https://github.com/garvmahajan20/JARVIS.git
+cd JARVIS
 ```
 
 ### Run the Frontend
